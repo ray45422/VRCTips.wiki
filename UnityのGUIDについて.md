@@ -19,6 +19,9 @@ GUIDとはなにか、UnityでGUIDがどのように使用されているか書�
 |0|パターン00|パターン01|
 |1|パターン10|パターン11|
 
+[検証に使ったファイル](https://github.com/ray45422/VRCTips/tree/main/UnityPackage)を置いておく
+検証に使用したのはUnity 2019.4.31f
+
 ## パターン00
 
 同じパスのファイルも、同じGUIDのファイルも存在しないパターン  
@@ -58,3 +61,6 @@ This file is new or has changed.
 同じパスにファイルが存在していて、同じGUIDであるパターン  
 ![Pattern11](https://github.com/ray45422/VRCTips/assets/8531031/73590e8f-69c0-48e6-ac4e-79f1e7228d09)  
 ファイル内容が更新され、GUIDはそのまま
+
+
+GUIDはファイルの参照として重要であるが、インポート時にはパスを優先して解決されるため参照が破壊されやすいので気を付けよう
